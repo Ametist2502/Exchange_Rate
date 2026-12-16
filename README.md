@@ -6,8 +6,8 @@ Dữ liệu được lấy từ [ExchangeRate-API](https://www.exchangerate-api.
 
 | Cặp tiền tệ | Tỷ giá |
 |---|---|
-| USD/VND | 26008.7133 |
-| USD/CNY | 6.7017 |
+| USD/VND | 26023.6049 |
+| USD/CNY | 6.7073 |
 
-*Cập nhật lần cuối: 2026-12-15 22:23:40*
+*Cập nhật lần cuối: 2026-12-16 13:50:25*
 
